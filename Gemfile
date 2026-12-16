@@ -70,4 +70,4 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "litestream", "~> 0.16.1"
+gem "litestream", "~> 0.16.2"
